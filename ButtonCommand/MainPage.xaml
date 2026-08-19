@@ -1,0 +1,78 @@
+﻿<Page
+    x:Class="ButtonCommand.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:ButtonCommand"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid Background="#b4f0c8">
+        <Border Width="500" Height="800"
+                BorderBrush="#065420"
+                BorderThickness="4">
+            <StackPanel Orientation="Vertical"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center">
+
+                <TextBlock Text="DOCTOR'S FORM"
+                       FontSize="30"
+                       FontFamily="Tw Cen MT"
+                       FontWeight="Bold"
+                           Foreground="#084014"/>
+                <TextBlock Text="USER NAME"
+                           Foreground="#084014"
+                           FontSize="25"
+                           FontFamily="Tw Cen MT"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           />
+                <TextBox PlaceholderText="Enter your username"
+                           Margin="13"
+                         Padding="20"
+                         Name="txtname"/>
+                <TextBlock Text="AGE"
+                           Foreground="#084014"
+                           FontSize="25"
+                           FontWeight="Bold"/>
+                <TextBox Name="TextAge"
+                         PlaceholderText="Enter your age"
+                         Margin="13"
+                         Padding="20"
+                         />
+                <Border
+                    BorderBrush="Black"
+                    Background="#5ecc8e"
+                    BorderThickness="4"
+                    Margin="0,10,0,0"
+                    CornerRadius="15">
+                    <Button Content="ADD DOCTOR"
+                            Name="btnAdd"
+                            HorizontalAlignment="Center"
+                            Background="Transparent"
+                            Padding="20"
+                            FontWeight="Bold" Click="btnAdd_Click"/>
+                    
+                </Border>
+                <Border
+                    BorderBrush="Black"
+                    Background="#5ecc8e"
+                    BorderThickness="4"
+                    Margin="0,10,0,0"
+                    CornerRadius="15">
+                    
+                    <Button Content="RESET"
+                    x:Name="btnReset"
+                    HorizontalAlignment="Center"
+                    Background="Transparent"
+                    Padding="20"
+                    FontWeight="bold" Click="btnReset_Click"/>
+                </Border>
+                <TextBlock x:Name="txtresult"
+                           Foreground="Beige"/>
+            </StackPanel>
+        </Border>
+        
+    </Grid>
+</Page>
